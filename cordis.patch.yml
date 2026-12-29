@@ -1,0 +1,9 @@
+# @qingfeng155/dsh-har-doctor 的 bundle patch：将插件挂载到当前 profile。
+# 支持在配置中将 registerTools 设为 false 以关闭 Agent 工具注册（零 Token 税模式）。
+- insert:
+    - id: dsh-har-doctor
+      name: '@qingfeng155/dsh-har-doctor'
+      config:
+        enabled: true
+        registerTools: true
+        maxUploadBytes: 52428800
