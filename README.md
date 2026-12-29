@@ -6,6 +6,16 @@
 
 ---
 
+## 界面预览
+
+### 0-Token 体检总览、精简瀑布流与 AI 脱敏视图
+![HAR 抓包排障工作台总览](./docs/assets/workbench-overview.png)
+
+### 双请求结构化 Diff（成功 vs 失败一键对比 JWT / Cookie / JSON 差异）
+![双请求结构化 Diff](./docs/assets/workbench-diff.png)
+
+---
+
 ## 为什么需要它？
 
 前后端联调、排查线上报错时，浏览器 F12 或 Charles / Fiddler 导出的 `.har` 文件动辄 20–100 MB：

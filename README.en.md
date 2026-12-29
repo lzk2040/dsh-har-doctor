@@ -4,6 +4,12 @@
 
 [简体中文](./README.md)
 
+## Screenshots
+
+![Workbench Overview & Redacted AI View](./docs/assets/workbench-overview.png)
+
+![Structured Dual-Request Diff](./docs/assets/workbench-diff.png)
+
 ## Highlights
 
 - **Consistent Local Redaction**: Replaces identical secrets with stable fingerprints (`<JWT#1>`, `<COOKIE#1>`, `<FIELD_SECRET#1>`) so DeepSeek can compare auth continuity across requests without ever seeing raw credentials. JWTs preserve safe diagnostic metadata (`alg`, `exp`, `expired`); `Set-Cookie` preserves `HttpOnly` / `SameSite` / `Secure` attributes.

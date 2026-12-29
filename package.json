@@ -2,7 +2,7 @@
   "name": "@qingfeng155/dsh-har-doctor",
   "version": "0.1.0",
   "description": "DSH 抓包排障医生：本地自动一致化脱敏、静态噪音折叠、0-Token 八类网络病灶预检、双请求 Diff 与一键导出复现脚本（零依赖）。Zero-dependency HAR network autopsy & redacted debugging workbench for DeepSeek Harness.",
-  "icon": "./docs/assets/icon.svg",
+  "icon": "./docs/assets/icon-180.png",
   "type": "module",
   "license": "MIT",
   "author": "lzk2040",
@@ -41,7 +41,7 @@
     "./client": "./src/client/index.js",
     "./cli": "./src/cli/index.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./icon": "./docs/assets/icon.svg",
+    "./icon": "./docs/assets/icon-180.png",
     "./package.json": "./package.json"
   },
   "dsh": {
